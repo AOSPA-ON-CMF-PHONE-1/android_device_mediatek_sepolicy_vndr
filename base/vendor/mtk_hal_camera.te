@@ -15,6 +15,8 @@ init_daemon_domain(mtk_hal_camera)
 # HAL implementation of the specified type over HwBinder.
 hal_server_domain(mtk_hal_camera, hal_camera)
 hal_server_domain(mtk_hal_camera, hal_mtk_bgs)
+add_service(mtk_hal_camera, mtk_hal_isphal_service)
+allow mtk_hal_camera mtk_hal_isphal_service:service_manager find;
 
 # Allow camerahalserver to use vendor binder IPC.
 vndbinder_use(mtk_hal_camera)

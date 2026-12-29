@@ -10,6 +10,8 @@
 # Purpose: Allow cameraserver to perform binder IPC to servers and callbacks.
 # call camerahalserver
 binder_call(cameraserver, mtk_hal_camera)
+allow cameraserver mtk_hal_isphal_service:service_manager find;
+allow priv_app mtk_hal_isphal_service:service_manager find;
 
 # call the graphics allocator hal
 binder_call(cameraserver, hal_graphics_allocator)
