@@ -19,4 +19,5 @@ allowxperm fastbootd bootdevice_block_device:blk_file ioctl {
   BLKSECDISCARD
   BLKDISCARD
   MMC_IOCTLCMD
+  UFS_IOCTLCMD
 };
